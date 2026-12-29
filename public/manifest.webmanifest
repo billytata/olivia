@@ -1,0 +1,19 @@
+{
+  "name": "OLIVIA — Mode de luxe de seconde main",
+  "short_name": "OLIVIA",
+  "description": "Marketplace C2C/B2C de mode de luxe de seconde main authentifiée.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#3D4A3A",
+  "orientation": "any",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
